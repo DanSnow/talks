@@ -1,6 +1,5 @@
-baseUrl: /slidev-workspace-starter
+baseUrl: /talks
 
 hero:
-  title: Slidev Workspace Starter
-  description: A starter for Slidev Workspace
-
+  title: Talks
+  description: Slides of David Peng Talks
